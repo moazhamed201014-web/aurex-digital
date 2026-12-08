@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AUREX DIGITAL – modernes Webdesign für Unternehmen.">
+  <title>AUREX DIGITAL — We build your digital future</title>
+  <style>
+    :root{--bg:#080d18;--panel:#101a2b;--blue:#55b8ff;--cyan:#83e5ff;--white:#f4f8ff;--muted:#a8b7cc;--line:rgba(131,229,255,.17)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(8,13,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.13em;font-size:1.02rem}.brand span{color:var(--blue)}
+    .links{display:flex;gap:30px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;background:linear-gradient(110deg,#3b9df0,#70d8ff);color:#06101e;font-weight:800;box-shadow:0 8px 30px rgba(67,174,255,.22);transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(67,174,255,.34)}
+    .hero{position:relative;overflow:hidden;padding:112px 0 100px;background:radial-gradient(ellipse at 78% 25%,rgba(38,133,210,.23),transparent 40%),radial-gradient(ellipse at 10% 85%,rgba(37,87,150,.17),transparent 40%)}
+    .hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(108,207,255,.12);border-radius:50%;right:-130px;top:40px;box-shadow:0 0 0 45px rgba(108,207,255,.025),0 0 0 95px rgba(108,207,255,.02);pointer-events:none}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+    h1{font-size:clamp(3rem,8vw,6.6rem);line-height:.98;letter-spacing:-.065em;margin:24px 0 24px;max-width:850px}
+    h1 em{font-style:normal;color:var(--blue)}.lead{max-width:590px;color:var(--muted);font-size:1.13rem;margin:0 0 32px}.hero-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+    .ghost{padding:12px 18px;border:1px solid var(--line);border-radius:999px;color:var(--white);font-weight:650}.ghost:hover{border-color:var(--blue)}
+    .hero-note{margin-top:58px;color:#71849f;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+    section{padding:88px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}.kicker{color:var(--blue);font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+    h2{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.045em;line-height:1.08;margin:10px 0 0}.section-desc{max-width:390px;color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(18,31,51,.95),rgba(12,21,36,.95));border:1px solid var(--line);border-radius:22px;padding:27px;min-height:220px;transition:.22s}.card:hover{transform:translateY(-5px);border-color:rgba(105,207,255,.48)}
+    .icon{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:rgba(77,177,255,.12);color:var(--cyan);font-size:1.25rem;margin-bottom:24px}.card h3{margin:0 0 9px;font-size:1.15rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .work{background:#0b1321}.project{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}.preview{height:205px;padding:22px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#234a6d,#101b2c 65%)}.mock{width:78%;height:145px;border:1px solid rgba(255,255,255,.25);border-radius:10px;background:#0a1321;padding:13px;box-shadow:0 15px 40px #0008}.mockbar{height:7px;width:42%;background:#61c7ff;border-radius:8px;margin-bottom:13px}.mockline{height:5px;width:70%;background:#31445e;border-radius:8px;margin:8px 0}.mockline.short{width:45%}.mockbox{height:38px;width:34%;background:linear-gradient(110deg,#348dd2,#78dfff);border-radius:5px;margin-top:12px}
+    .project-info{padding:21px}.project-info h3{margin:0 0 5px}.project-info p{margin:0;color:var(--muted);font-size:.9rem}.tag{display:inline-block;margin-top:14px;font-size:.72rem;color:var(--cyan);border:1px solid var(--line);padding:5px 9px;border-radius:30px}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.about-panel{padding:30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#14243a,#0d1728)}.stat{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);color:var(--muted)}.stat:last-child{border:0}.stat strong{color:var(--white)}
+    .cta{padding:52px;border-radius:28px;background:radial-gradient(ellipse at 80% 10%,rgba(83,190,255,.25),transparent 45%),linear-gradient(120deg,#13243b,#0d1728);border:1px solid var(--line);text-align:center}.cta p{color:var(--muted);max-width:570px;margin:14px auto 25px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:#8495ad;font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){.links{display:none}.hero{padding:85px 0 72px}section{padding:68px 0}.section-top{display:block}.section-desc{margin-top:15px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:25px}.cta{padding:36px 22px}.hero-note{margin-top:40px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">AUREX<span>.</span> DIGITAL</a>
+  <div class="links"><a href="#services">Leistungen</a><a href="#work">Projekte</a><a href="#about">Über uns</a><a href="#contact">Kontakt</a></div>
+  <a class="btn" href="#contact">Projekt ansehen</a>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap">
+    <div class="eyebrow"><span class="dot"></span> Digital design studio</div>
+    <h1>Dein Auftritt.<br><em>Deine Zukunft.</em></h1>
+    <p class="lead">Wir gestalten moderne digitale Auftritte, die dein Unternehmen klar, professionell und überzeugend präsentieren.</p>
+    <div class="hero-actions"><a class="btn" href="#contact">Projekt entdecken&nbsp; ↗</a><a class="ghost" href="#work">Unsere Konzepte</a></div>
+    <div class="hero-note">Klar im Design&nbsp; · &nbsp;Stark im Auftritt&nbsp; · &nbsp;Für alle Geräte gedacht</div>
+  </div></section>
+  <section id="services"><div class="wrap">
+    <div class="section-top"><div><div class="kicker">Was wir machen</div><h2>Digital. Durchdacht.<br>Auf den Punkt.</h2></div><p class="section-desc">Ein guter erster Eindruck beginnt online. Wir setzen auf klare Gestaltung und eine einfache Nutzerführung.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">✳</div><h3>Modernes Webdesign</h3><p>Ein eigenständiger Look, der zu deinem Unternehmen und deiner Marke passt.</p></article>
+      <article class="card"><div class="icon">▣</div><h3>Mobile Darstellung</h3><p>Übersichtliche Seiten, die auf Smartphones, Tablets und Computern funktionieren.</p></article>
+      <article class="card"><div class="icon">↗</div><h3>Klare Präsentation</h3><p>Leistungen, Informationen und Kontaktmöglichkeiten sinnvoll strukturiert.</p></article>
+    </div>
+  </div></section>
+  <section class="work" id="work"><div class="wrap">
+    <div class="section-top"><div><div class="kicker">Ausgewählte Konzepte</div><h2>Ideen werden<br>zu Auftritten.</h2></div><p class="section-desc">Drei mögliche Branchen für individuelle Website-Konzepte.</p></div>
+    <div class="grid">
+      <article class="project"><div class="preview"><div class="mock"><div class="mockbar"></div><div class="mockline"></div><div class="mockline short"></div><div class="mockbox"></div></div></div><div class="project-info"><h3>Barber & Grooming</h3><p>Ein markanter Auftritt für einen modernen Barbershop.</p><span class="tag">BRANCHENKONZEPT</span></div></article>
+      <article class="project"><div class="preview" style="background:radial-gradient(circle at 50% 40%,#315849,#101b2c 65%)"><div class="mock"><div class="mockbar" style="background:#8ad7a8"></div><div class="mockline"></div><div class="mockline short"></div><div class="mockbox" style="background:linear-gradient(110deg,#438a68,#a1e6b9)"></div></div></div><div class="project-info"><h3>Restaurant & Café</h3><p>Ein einladendes Konzept für Speisen, Angebote und Kontakt.</p><span class="tag">BRANCHENKONZEPT</span></div></article>
+      <article class="project"><div class="preview" style="background:radial-gradient(circle at 50% 40%,#594b83,#101b2c 65%)"><div class="mock"><div class="mockbar" style="background:#b9a2ff"></div><div class="mockline"></div><div class="mockline short"></div><div class="mockbox" style="background:linear-gradient(110deg,#7562ba,#c1aaff)"></div></div></div><div class="project-info"><h3>Fitness & Training</h3><p>Ein dynamischer Auftritt für Studios und Trainingsangebote.</p><span class="tag">BRANCHENKONZEPT</span></div></article>
+    </div>
+  </div></section>
+  <section id="about"><div class="wrap about">
+    <div><div class="kicker">Die Idee hinter AUREX</div><h2>Gute Ideen verdienen einen starken digitalen Auftritt.</h2><p class="lead" style="font-size:1rem;margin-top:18px">AUREX DIGITAL ist ein Webdesign-Konzept mit Fokus auf klare Gestaltung, verständliche Inhalte und moderne digitale Erlebnisse.</p></div>
+    <div class="about-panel"><div class="eyebrow">Unser Anspruch</div><div class="stat"><span>Design</span><strong>Klar & modern</strong></div><div class="stat"><span>Erlebnis</span><strong>Einfach & intuitiv</strong></div><div class="stat"><span>Darstellung</span><strong>Responsive</strong></div><div class="stat"><span>Zusammenarbeit</span><strong>Transparent</strong></div></div>
+  </div></section>
+  <section id="contact"><div class="wrap"><div class="cta"><div class="kicker">Lass uns starten</div><h2>Deine Idee verdient<br>einen guten Auftritt.</h2><p>Du hast eine Website-Idee? AUREX DIGITAL entwickelt daraus ein klares, modernes Konzept.</p><a class="btn" href="mailto:hello@example.com?subject=AUREX%20DIGITAL%20Anfrage">Kontakt aufnehmen&nbsp; ↗</a><p style="font-size:.75rem;margin-bottom:0">Demo-Vorlage: Die Kontaktadresse muss vor einer echten Veröffentlichung ersetzt werden.</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><span class="brand">AUREX<span>.</span> DIGITAL</span><span>© 2026 AUREX DIGITAL · Demo-Website</span></div></footer>
+</body></html>
